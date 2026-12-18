@@ -1,0 +1,20 @@
+{
+  "name": "jukslare-stats",
+  "version": "1.0.0",
+  "description": "Discord server statistikası botu: mesaj və səs reytinqi. Jukslare tərəfindən hazırlanıb.",
+  "main": "index.js",
+  "author": "Jukslare (https://github.com/Jukslare)",
+  "license": "MIT",
+  "homepage": "https://github.com/Jukslare/jukslare-stats#readme",
+  "repository": { "type": "git", "url": "https://github.com/Jukslare/jukslare-stats.git" },
+  "keywords": ["discord", "discord-bot", "statistics", "leaderboard", "jukslare"],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
